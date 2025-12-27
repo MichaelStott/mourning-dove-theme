@@ -1,0 +1,26 @@
+{
+  "name": "mourning-dove-theme",
+  "displayName": "Mourning Dove Theme",
+  "description": "A mourning dove inspired theme",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mourning Dove",
+        "uiTheme": "vs",
+        "path": "./themes/mourning-dove-color-theme.json"
+      }
+    ]
+  },
+  "publisher": "MichaelStott",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MichaelStott/mourning-dove-theme"
+  }
+}
